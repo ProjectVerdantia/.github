@@ -1,7 +1,7 @@
 # Verdantia
 
-Grown here. Sold abroad.
+Food systems, made legible.
 
-Verdantia is a global trade network that connects farmers and licensed exporters with importers in any country, and checks everyone before they talk.
+Verdantia is an agri-food intelligence platform: trade, production and market data in one place for governments, food companies and their advisers, with a verified network of producers and traders.
 
 [verdantia.si](https://verdantia.si)
